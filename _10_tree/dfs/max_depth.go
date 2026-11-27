@@ -13,11 +13,7 @@ func maxDepth(root *TreeNode) int {
 	leftMax := maxDepth(root.Left)
 	rightMax := maxDepth(root.Right)
 
-	if leftMax > rightMax {
-		return 1 + leftMax
-	}
-
-	return 1 + rightMax
+	return 1 + max(leftMax, rightMax)
 }
 
 Time:  O(n)
