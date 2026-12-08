@@ -1,3 +1,4 @@
+package main
 type TreeNode struct {
 	Val int
 	Left *TreeNode
@@ -31,5 +32,5 @@ func diameterOfBinaryTree(root *TreeNode) int {
     return diameter
 }
 
-Time:  O(n)
-Space: O(h)
+// Time:  O(n)
+// Space: O(h)
