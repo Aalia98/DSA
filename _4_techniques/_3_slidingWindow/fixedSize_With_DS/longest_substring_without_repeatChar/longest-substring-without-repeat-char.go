@@ -9,7 +9,7 @@ func lengthOfLongestSubstring(s string) int {
 	left := 0
 
 	for right := 0; right < len(s); right++ {
-		if mp[s[right]] {
+		for mp[s[right]] {
 			delete(mp, s[left])
 			left++
 		}
