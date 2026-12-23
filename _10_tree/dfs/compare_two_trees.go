@@ -13,11 +13,7 @@ func compareTrees(p *TreeNode, q *TreeNode) bool {
 		return false
 	}
 
-	if p.Val != q.Val {
-		return false
-	}
-
-	return compareTrees(p.Left, q.Left) && compareTrees(p.Right, q.Right)
+	return p.Val == q.Val && compareTrees(p.Left, q.Left) && compareTrees(p.Right, q.Right)
 }
 
 Time:  O(n)
