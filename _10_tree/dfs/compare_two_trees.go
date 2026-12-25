@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/same-tree/description/?difficulty=EASY&topicSlugs=array
+
 type TreeNode struct {
 	Val int
 	Left *TreeNode

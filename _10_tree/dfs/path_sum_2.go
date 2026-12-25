@@ -1,7 +1,5 @@
 // https://leetcode.com/problems/path-sum-ii/description/?difficulty=EASY&topicSlugs=array
 
-// https://leetcode.com/problems/path-sum/description/?difficulty=EASY&topicSlugs=array
-
 type TreeNode struct {
 	Val int
 	Left *TreeNode
